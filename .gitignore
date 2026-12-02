@@ -1,0 +1,35 @@
+﻿# WordPress
+wp-config.php
+wp-content/uploads/
+wp-content/cache/
+wp-content/upgrade/
+*.log
+debug.log
+
+# Секреты
+.env
+.env.*
+*.pem
+*.key
+secrets.json
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Дампы БД
+*.sql
+*.sql.gz
+
+# Архивы
+*.zip
+*.tar.gz
+*.rar
+
+# Временные
+*.bak
+*.tmp
+*.swp
+*~
