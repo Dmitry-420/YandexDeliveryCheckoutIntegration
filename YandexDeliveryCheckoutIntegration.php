@@ -2,6 +2,8 @@
 /*
 Plugin Name: Яндекс Доставка ПВЗ (classic checkout + city filter)
 Description: Синхронизация ПВЗ Яндекс Доставки с выбором на карте для классического checkout WooCommerce. Поддержка виртуальных товаров.
+Author: Dmitriy Ryndin
+Author URI: https://t.me/DmitriyRyndin
 Version: 2.9
 */
 

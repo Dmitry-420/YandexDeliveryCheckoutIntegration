@@ -3,7 +3,8 @@
 Plugin Name: Yandex Delivery Tracking Buttons
 Description: Отслеживание Яндекс Доставки для покупателя и менеджера, запрос ссылки и ручная отмена заявки из карточки заказа.
 Version: 2.2.0
-Author: Custom
+Author: Dmitriy Ryndin
+Author URI: https://t.me/DmitriyRyndin
 Requires Plugins: woocommerce
 */
 

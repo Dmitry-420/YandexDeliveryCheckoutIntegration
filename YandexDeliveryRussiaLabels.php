@@ -3,7 +3,8 @@
 Plugin Name: Yandex Delivery Label Print
 Description: Кнопка печати HTML-этикетки Яндекс в заказе WooCommerce.
 Version: 1.0.3
-Author: Custom
+Author: Dmitriy Ryndin
+Author URI: https://t.me/DmitriyRyndin
 */
 
 if (!defined('ABSPATH')) {
@@ -242,7 +243,7 @@ if (!class_exists('WC_Yandex_Delivery_Label_Print')) {
     $recipient_phone   = esc_html($d['recipient_phone']);
     $seller            = esc_html($d['seller']);
     $bottom_code       = esc_html($d['bottom_code']);
-
+    $jsbarcode_url = esc_url( plugins_url( 'assets/JsBarcode.all.min.js', __FILE__ ) );
     $top_code_json    = wp_json_encode($d['top_code']);
     $middle_code_json = wp_json_encode($d['middle_code']);
     $bottom_code_json = wp_json_encode($d['bottom_code']);
@@ -545,7 +546,7 @@ if (!class_exists('WC_Yandex_Delivery_Label_Print')) {
         </div>
     </div>
 
-    <script src="https://cdn.jsdelivr.net/npm/jsbarcode@3.11.6/dist/JsBarcode.all.min.js"></script>
+    <script src="' . $jsbarcode_url . '"></script>
 
     <script>
         (function() {

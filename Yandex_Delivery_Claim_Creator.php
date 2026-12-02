@@ -3,7 +3,8 @@
  * Plugin Name: Yandex Delivery Russia for WooCommerce
  * Description: Интеграция WooCommerce с API Яндекс Доставки по России. Только доставка до ПВЗ (self_pickup).
  * Version: 1.0.3
- * Author: Custom
+ *Author: Dmitriy Ryndin
+ *Author URI: https://t.me/DmitriyRyndin
  * Requires Plugins: woocommerce
  */
 
